@@ -4,15 +4,11 @@ En esta sección, se realizó un análisis detallado del problema y su relevanci
 
 **Lo puedes encontrar a continuación**  
 
----
-
 # Sección 2: Entendimiento y Preparación de los Datos
 
 Se llevó a cabo un exhaustivo perfilamiento y análisis de la calidad de los datos disponibles. Se detalló el tratamiento necesario, incluyendo las transformaciones y preparaciones realizadas para alinear los datos con las técnicas de análisis seleccionadas. Este proceso garantizó que los datos estuvieran listos para el modelado.
 
 **Lo puedes encontrar a continuación**  
-
----
 
 # Sección 3: Modelado y Evaluación
 
@@ -26,7 +22,6 @@ Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos d
 
 **Lo puedes encontrar a continuación**  
 
----
 
 # Sección 4: Resultados
 
@@ -34,19 +29,13 @@ Se presentaron los resultados del análisis, destacando cómo estos contribuyen 
 
 **Lo puedes encontrar a continuación**  
 
----
-
-## El video se encuentra a continuación  
-
----
+**El video se encuentra a continuación**
 
 # Sección 5: Mapa de Actores
 
 Se identificó una organización que puede beneficiarse del modelo analítico desarrollado. Se describieron los diferentes tipos de actores relacionados (como clientes, financiadores y asociados) y se discutieron los beneficios y riesgos asociados para cada tipo de actor.
 
 **Lo puedes encontrar a continuación**  
-
----
 
 # Sección 6: Trabajo en Equipo
 
