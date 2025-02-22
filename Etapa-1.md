@@ -36,7 +36,7 @@ Se presentaron los resultados del análisis, destacando cómo estos contribuyen 
 
 ---
 
-# El video se encuentra a continuación  
+## El video se encuentra a continuación  
 
 ---
 
