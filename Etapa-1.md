@@ -34,7 +34,7 @@ Se presentaron los resultados del análisis, destacando cómo estos contribuyen 
 
 Se identificó una organización que puede beneficiarse del modelo analítico desarrollado. Se describieron los diferentes tipos de actores relacionados (como clientes, financiadores y asociados) y se discutieron los beneficios y riesgos asociados para cada tipo de actor.
 
-**Lo puedes encontrar a continuación**  
+[**Lo puedes encontrar a continuación**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/docs/Entendimiento%20del%20negocio%20y%20enfoque%20anal%C3%ADtico.pdf)
 
 # Sección 6: Trabajo en Equipo
 
