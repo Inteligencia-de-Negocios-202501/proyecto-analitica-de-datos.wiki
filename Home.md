@@ -13,3 +13,4 @@ El modelo implementado es de **aprendizaje supervisado** y se basa en técnicas 
 - Andres Caballero - 202216295
 - Adriana Sofía Rozo Cepeda - 20221498
 - Tomas Alberto Rodríguez Peña - 202212868
+
