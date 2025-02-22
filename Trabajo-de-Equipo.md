@@ -1,4 +1,4 @@
-<html><head></head><body><p>Aquí tienes la <strong>Sección 5: Trabajo en equipo</strong>, basada en la estructura solicitada:</p>
+<html><head></head><body>
 <hr>
 <h2><strong>Sección 5: Trabajo en equipo</strong></h2>
 <p>En esta sección se detallan los roles, tareas realizadas por cada integrante del equipo, el tiempo invertido en cada actividad, los algoritmos trabajados, los retos enfrentados y las soluciones propuestas. También se asigna la distribución de 100 puntos entre los miembros del grupo, considerando su compromiso, calidad de contribución y participación equitativa.</p>
