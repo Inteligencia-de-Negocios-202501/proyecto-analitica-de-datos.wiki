@@ -3,6 +3,7 @@
 En esta sección, se realizó un análisis detallado del problema y su relevancia para el negocio. Se completó una tabla que describe el problema identificado, los objetivos de negocio, la organización beneficiada y el impacto esperado en Colombia. Además, se definió el enfoque analítico, especificando la categoría de análisis utilizada (como descriptivo o predictivo), el tipo de aprendizaje implementado y las técnicas y algoritmos seleccionados.
 
 [**Lo puedes encontrar a continuación**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/docs/Entendimiento%20del%20negocio%20y%20enfoque%20anal%C3%ADtico.pdf)
+
 [**Modelo Canvas**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/docs/Machine%20Learning%20Canvas%20(v1.2).pdf)
 
 # Sección 2: Entendimiento y Preparación de los Datos
