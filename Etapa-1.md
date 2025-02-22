@@ -20,7 +20,7 @@ Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos d
 
 - **Random Forest Classifier**: Utilizamos este método, que combina varios árboles de decisión para mejorar la precisión y la robustez del modelo. Al promediar las decisiones de múltiples árboles, el Random Forest es más resistente a datos ruidosos y complejos, proporcionando una clasificación más fiable.
 
-- **Logistic Regression**: Este modelo estadístico es ampliamente utilizado en clasificación binaria. Estima la probabilidad de que una instancia pertenezca a una de las dos categorías basándose en una combinación lineal de sus características. Su interpretabilidad y eficiencia lo hacen una herramienta valiosa en la detección de patrones.
+- [**Logistic Regression**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/Regresion_Logistica.ipynb): Este modelo estadístico es ampliamente utilizado en clasificación binaria. Estima la probabilidad de que una instancia pertenezca a una de las dos categorías basándose en una combinación lineal de sus características. Su interpretabilidad y eficiencia lo hacen una herramienta valiosa en la detección de patrones.
 
 # Sección 4: Resultados
 
