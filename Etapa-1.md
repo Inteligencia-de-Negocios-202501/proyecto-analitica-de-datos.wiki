@@ -40,4 +40,4 @@ Se identificó una organización que puede beneficiarse del modelo analítico de
 
 Se documentaron los roles y tareas realizadas por cada miembro del grupo, el tiempo invertido en cada tarea y los retos enfrentados. Se reflexionó sobre la distribución de puntos y se identificaron áreas de mejora para futuras entregas del proyecto.
 
-**Lo puedes encontrar a continuación**
+[**Lo puedes encontrar a continuación**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/wiki/Trabajo-de-Equipo)
