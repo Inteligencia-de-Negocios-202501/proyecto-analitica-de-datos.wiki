@@ -38,9 +38,9 @@ Andrés Caballero | Líder de Analítica | Elaboración de la Sección 1 (Entend
 <h3><strong>Distribución de puntos y áreas de mejora</strong></h3>
 <p>Se realizó la siguiente distribución de 100 puntos basada en el compromiso, calidad de la contribución y cumplimiento de las tareas asignadas:</p>
 <ul>
-<li><strong>Tomás Alberto Rodríguez Peña:</strong> 35 puntos</li>
-<li><strong>Andrés Caballero:</strong> 33 puntos</li>
-<li><strong>Adriana Sofía Rozo Cepeda:</strong> 32 puntos</li>
+<li><strong>Tomás Alberto Rodríguez Peña:</strong> 33.3 puntos</li>
+<li><strong>Andrés Caballero:</strong> 33.3 puntos</li>
+<li><strong>Adriana Sofía Rozo Cepeda:</strong> 33.3 puntos</li>
 </ul>
 <h4><strong>Áreas de mejora para futuras entregas:</strong></h4>
 <ul>
@@ -49,4 +49,3 @@ Andrés Caballero | Líder de Analítica | Elaboración de la Sección 1 (Entend
 <li><strong>Mejor gestión del tiempo y reuniones de sincronización</strong>: Establecer reuniones más frecuentes para asegurar un avance homogéneo entre las secciones del proyecto.</li>
 </ul>
 <hr>
-<p>Con esta estructura, la documentación refleja el esfuerzo del equipo, los desafíos superados y el impacto del modelo en el contexto del proyecto. 🚀</p></body></html>
