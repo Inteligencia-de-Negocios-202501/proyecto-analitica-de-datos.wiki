@@ -3,6 +3,7 @@
 En esta sección, se realizó un análisis detallado del problema y su relevancia para el negocio. Se completó una tabla que describe el problema identificado, los objetivos de negocio, la organización beneficiada y el impacto esperado en Colombia. Además, se definió el enfoque analítico, especificando la categoría de análisis utilizada (como descriptivo o predictivo), el tipo de aprendizaje implementado y las técnicas y algoritmos seleccionados.
 
 **Lo puedes encontrar a continuación**  
+**Modelo Canvas** 
 
 # Sección 2: Entendimiento y Preparación de los Datos
 
