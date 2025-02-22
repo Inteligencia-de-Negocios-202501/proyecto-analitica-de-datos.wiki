@@ -33,8 +33,6 @@ Andrés Caballero | Líder de Analítica | Elaboración de la Sección 1 (Entend
 <ul>
 <li><strong>Optimización del código</strong>, mejorando la eficiencia en la implementación de modelos de clasificación.</li>
 <li><strong>Análisis de métricas</strong>, proporcionando explicaciones claras sobre la interpretación de precisión, recall y F1-score.</li>
-<li><strong>Estructuración de la documentación</strong>, ayudando a organizar y redactar secciones clave del informe.</li>
-<li><strong>Generación de gráficos y análisis de palabras clave</strong>, facilitando la identificación de términos recurrentes en noticias falsas y verdaderas.</li>
 </ul>
 <hr>
 <h3><strong>Distribución de puntos y áreas de mejora</strong></h3>
