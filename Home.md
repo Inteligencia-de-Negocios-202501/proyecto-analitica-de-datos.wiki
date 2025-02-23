@@ -11,7 +11,7 @@ El modelo implementado es de **aprendizaje supervisado** y se basa en técnicas 
 ## Integrantes
 
 - Andres Camilo Caballero Ayala - 202216295
-- Adriana Sofía Rozo Cepeda - 20221498
+- Adriana Sofía Rozo Cepeda - 202211498
 - Tomas Alberto Rodríguez Peña - 202212868
 
 ## [Link Video Resultados](https://www.youtube.com/watch?v=9AljS4o6NeM)
