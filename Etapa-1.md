@@ -24,11 +24,9 @@ Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos d
 
 # Sección 4: Resultados
 
-Se presentaron los resultados del análisis, destacando cómo estos contribuyen a la comprensión del problema y a los objetivos de negocio. Se incluyó un análisis de las palabras para relacionar las opiniones con los ODS y se propusieron estrategias basadas en los resultados. También se proporcionaron los datos de prueba en formato Excel, con etiquetas asignadas por el modelo, y se publicó un video explicativo sobre el proyecto.
+Se presentaron los resultados del análisis, destacando cómo estos contribuyen a la comprensión del problema y a los objetivos de negocio. 
 
-**Lo puedes encontrar a continuación**  
-
-**El video se encuentra a continuación**
+[**El video se encuentra a continuación**]()
 
 # Sección 5: Mapa de Actores
 
