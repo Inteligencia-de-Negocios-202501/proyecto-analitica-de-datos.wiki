@@ -10,7 +10,7 @@ En esta sección, se realizó un análisis detallado del problema y su relevanci
 
 Se llevó a cabo un exhaustivo perfilamiento y análisis de la calidad de los datos disponibles. Se detalló el tratamiento necesario, incluyendo las transformaciones y preparaciones realizadas para alinear los datos con las técnicas de análisis seleccionadas. Este proceso garantizó que los datos estuvieran listos para el modelado.
 
-**Lo puedes encontrar a continuación**  
+[**Lo puedes encontrar a continuación**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/proyecto_1_BI.ipynb)
 
 # Sección 3: Modelado y Evaluación
 
