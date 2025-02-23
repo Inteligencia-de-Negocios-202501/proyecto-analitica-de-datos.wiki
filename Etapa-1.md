@@ -4,7 +4,7 @@ En esta sección, se realizó un análisis detallado del problema y su relevanci
 
 [**Lo puedes encontrar a continuación**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/docs/Entendimiento%20del%20negocio%20y%20enfoque%20anal%C3%ADtico.pdf)
 
-[**Modelo Canvas**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/docs/Machine%20Learning%20Canvas%20(v1.2).pdf)
+[**Modelo Canvas**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/docs/Machine%20Learning%20Canvas.pdf)
 
 # Sección 2: Entendimiento y Preparación de los Datos
 
