@@ -18,7 +18,7 @@ Para abordar la tarea de aprendizaje automático, se aplicaron tres algoritmos d
 
 - [**Decision Tree Classifier**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/DecisionTreeModel.ipynb): Este algoritmo es fácil de implementar y de entender. Genera un modelo en forma de árbol que muestra claramente las decisiones y reglas utilizadas para clasificar los datos, lo que facilita la interpretación de los resultados y las decisiones del modelo.
 
-- **Random Forest Classifier**: Utilizamos este método, que combina varios árboles de decisión para mejorar la precisión y la robustez del modelo. Al promediar las decisiones de múltiples árboles, el Random Forest es más resistente a datos ruidosos y complejos, proporcionando una clasificación más fiable.
+- [**Random Forest Classifier**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/RandomForest.ipynb): Utilizamos este método, que combina varios árboles de decisión para mejorar la precisión y la robustez del modelo. Al promediar las decisiones de múltiples árboles, el Random Forest es más resistente a datos ruidosos y complejos, proporcionando una clasificación más fiable.
 
 - [**Logistic Regression**](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/blob/main/Regresion_Logistica.ipynb): Este modelo estadístico es ampliamente utilizado en clasificación binaria. Estima la probabilidad de que una instancia pertenezca a una de las dos categorías basándose en una combinación lineal de sus características. Su interpretabilidad y eficiencia lo hacen una herramienta valiosa en la detección de patrones.
 
