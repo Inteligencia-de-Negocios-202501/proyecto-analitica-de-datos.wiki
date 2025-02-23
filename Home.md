@@ -14,7 +14,7 @@ El modelo implementado es de **aprendizaje supervisado** y se basa en técnicas 
 - Adriana Sofía Rozo Cepeda - 20221498
 - Tomas Alberto Rodríguez Peña - 202212868
 
-Link Video Resultados: https://youtu.be/qXL-h3NHK-8
+## [Link Video Resultados:](https://www.youtube.com/watch?v=EiUAmHCgXus)
 
-## [Etapa 1](https://www.youtube.com/watch?v=EiUAmHCgXus)
+## [Etapa 1](ttps://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/wiki/Etapa-1)
 
