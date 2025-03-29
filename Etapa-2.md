@@ -1,24 +1,24 @@
-## Sección 1: Contexto del Proyecto
+# Sección 1: Contexto del Proyecto
 
-### Contexto y Justificación
+## Contexto y Justificación
 La proliferación de noticias falsas sobre política, tanto a nivel local como internacional, afecta la confianza en las instituciones democráticas y debilita la estabilidad social. Para afrontar esta problemática, se decidió aplicar técnicas de aprendizaje automático al análisis de noticias, permitiendo procesar grandes volúmenes de texto y detectar rápidamente contenido engañoso.
 
-### Motivación
+## Motivación
 La necesidad de un sistema automatizado surge debido a la gran cantidad de noticias generadas en múltiples plataformas. Un modelo de aprendizaje automático mejora la precisión de la clasificación, reduciendo el riesgo de desinformación y polarización social.
 
-### Objetivos
+## Objetivos
 - **Análisis automatizado:** Implementar un _pipeline_ que realice preprocesamiento y clasificación de noticias.  
 - **Actualización continua:** Reentrenar el modelo con nuevos datos para mantener una predicción precisa.  
 - **API accesible:** Exponer las funcionalidades del modelo mediante FastAPI, facilitando su integración en diversos entornos.
 
-### Alcance
+## Alcance
 El proyecto comprende el desarrollo de un prototipo para clasificar noticias (reales/falsas) con enfoque orientado al ámbito político, que incluye un flujo completo de preprocesamiento y un servicio de inferencia y reentrenamiento desplegado como API.
 
 ---
 
-## Sección 2: Proceso de Automatización del Modelo
+# Sección 2: Proceso de Automatización del Modelo
 
-### Creación del Pipeline
+## Creación del Pipeline
 
 1. **Preprocesamiento de Datos**  
    - Tokenización, eliminación de puntuación, normalización de mayúsculas, reemplazo de números, eliminación de caracteres no ASCII y _stopwords_, además de _stemming_ en español.  
@@ -32,37 +32,37 @@ El proyecto comprende el desarrollo de un prototipo para clasificar noticias (re
 3. **Persistencia del Modelo**  
    - El modelo entrenado se guarda en un archivo `.joblib`, permitiendo su reutilización.
 
-### Implementación de la API
+## Implementación de la API
 Se desarrolló con **FastAPI** y se expusieron los siguientes _endpoints_:
 - **`/predict/`**: Recibe una lista de noticias y devuelve la clasificación (`Real` o `Falsa`) más la probabilidad correspondiente.  
 - **`/predict_csv/`**: Procesa un archivo CSV sin columna de etiquetas y genera predicciones masivas.  
 - **`/retrain/`**: Reentrena el modelo desde cero con nuevos datos, garantizando su actualización continua.
 
-### Definiciones de Re-entrenamiento
+## Definiciones de Re-entrenamiento
 - **Reentrenamiento completo (Implementado)**: Vuelve a entrenar el modelo utilizando todo el histórico más los nuevos datos.  
 - **Aprendizaje incremental**: Actualiza el modelo usando solo los datos nuevos (no implementado en esta etapa).  
 - **Enseñanza activa**: Selecciona un subconjunto “informativo” para reducir el tiempo de entrenamiento (no implementado).
 
 ---
 
-## Sección 3: Desarrollo de la Aplicación y Justificación
+# Sección 3: Desarrollo de la Aplicación y Justificación
 
-### Descripción del Usuario/Rol
+## Descripción del Usuario/Rol
 - **Periodistas y verificadores**: Validan la veracidad de las noticias antes de publicarlas.  
 - **Entidades gubernamentales**: Evalúan la información pública y detectan campañas de desinformación.  
 - **Consumidores de noticias**: Obtienen una fuente confiable y reducen el riesgo de contenido engañoso.
 
-### Conexión con el Proceso de Negocio
+## Conexión con el Proceso de Negocio
 La solución respalda el proceso de **verificación y moderación de contenido**, reduciendo los riesgos de desinformación para medios de comunicación y redes oficiales.
 
-### Importancia para los Usuarios Finales
+## Importancia para los Usuarios Finales
 - Ahorro de tiempo para periodistas.  
 - Herramientas de análisis para reguladores gubernamentales.  
 - Mayor confianza para lectores en general.
 
 ---
 
-## Sección 4: Recursos e Integración
+# Sección 4: Recursos e Integración
 
 **Recursos informáticos requeridos**  
 - Servidor o entorno con CPU multinúcleo y al menos 8 GB de RAM para entrenar y ejecutar el modelo.  
@@ -80,19 +80,19 @@ La solución respalda el proceso de **verificación y moderación de contenido**
 
 ---
 
-## Sección 5: Resultados
+# Sección 5: Resultados
 
-### Video de Resultados
+## Video de Resultados
 El video demostrativo se encuentra disponible en: [Ejemplo de Enlace](https://example.com/video/resultado_api)
 
-### Impacto en Colombia
+## Impacto en Colombia
 La detección temprana de noticias falsas contribuye a preservar la estabilidad social y política, al tiempo que fortalece la transparencia institucional y la confianza ciudadana.
 
 ---
 
-## Sección 6: Trabajo en Equipo
+# Sección 6: Trabajo en Equipo
 
-### Roles y Tareas
+## Roles y Tareas
 
 1. **Adriana Sofia Rozo Cepeda (Líder de Proyecto)**
    - Definición de fechas y verificación de asignaciones.  
@@ -112,7 +112,7 @@ La detección temprana de noticias falsas contribuye a preservar la estabilidad 
 **Distribución de 100 puntos**  
 Cada integrante recibió 33.3 puntos, debido a su contribución equitativa.
 
-### Reuniones de Grupo
+## Reuniones de Grupo
 
 - **Reunión de Lanzamiento (15/03/2025)**: Definición de roles y plan de trabajo.  
 - **Reunión de Seguimiento (20/03/2025)**: Revisión del _pipeline_ de preprocesamiento y prototipo de la API.  
@@ -125,7 +125,7 @@ Cada integrante recibió 33.3 puntos, debido a su contribución equitativa.
 
 ---
 
-## Bibliografía
+# Bibliografía
 
 1. **Bishop, C. M. (2006).** _Pattern Recognition and Machine Learning_. Springer.  
 2. **Ramos Fernández, J. (2018).** _Aprendizaje automático para flujos de datos_. Universidad Politécnica de Madrid.  
