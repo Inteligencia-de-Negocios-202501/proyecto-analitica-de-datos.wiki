@@ -90,41 +90,6 @@ La detección temprana de noticias falsas contribuye a preservar la estabilidad 
 
 ---
 
-# Sección 6: Trabajo en Equipo
-
-## Roles y Tareas
-
-1. **Adriana Sofia Rozo Cepeda (Líder de Proyecto)**
-   - Definición de fechas y verificación de asignaciones.  
-   - Coordinación de entregables y supervisión de la documentación.  
-   - Tiempo dedicado: 15 horas.
-
-2. **Tomas Alberto Rodriguez Peña (Ingeniero de Datos)**
-   - Responsable del _pipeline_ y del modelo analítico.  
-   - Implementación de transformaciones y entrenamiento del _Random Forest_.  
-   - Tiempo dedicado: 15 horas.
-
-3. **Andrés Caballero (Ingeniero de Software)**
-   - Desarrollo de la API en FastAPI y creación del video de resultados.  
-   - Gestión de _endpoints_ y validación de entradas/salidas.  
-   - Tiempo dedicado: 15 horas.
-
-**Distribución de 100 puntos**  
-Cada integrante recibió 33.3 puntos, debido a su contribución equitativa.
-
-## Reuniones de Grupo
-
-- **Reunión de Lanzamiento (15/03/2025)**: Definición de roles y plan de trabajo.  
-- **Reunión de Seguimiento (20/03/2025)**: Revisión del _pipeline_ de preprocesamiento y prototipo de la API.  
-- **Reunión de Finalización (28/03/2025)**: Integración de la documentación y preparación de la demostración final.
-
-**Aspectos a mejorar**  
-- Explorar el aprendizaje incremental para el _retrain_.  
-- Ampliar la variedad de datos para mitigar sesgos.  
-- Documentar de forma más exhaustiva los experimentos de hiperparámetros.
-
----
-
 # Bibliografía
 
 1. **Bishop, C. M. (2006).** _Pattern Recognition and Machine Learning_. Springer.  
