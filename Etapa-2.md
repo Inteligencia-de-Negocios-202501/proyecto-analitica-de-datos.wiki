@@ -1,4 +1,4 @@
-# Etapa 2: Documentación de la API
+# Documentación de la API
 
 ---
 
