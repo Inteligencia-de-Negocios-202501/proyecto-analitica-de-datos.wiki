@@ -1,7 +1,3 @@
-# Documentación de la API
-
----
-
 ## Sección 1: Contexto del Proyecto
 
 ### Contexto y Justificación
