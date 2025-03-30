@@ -1,5 +1,9 @@
 # Proyecto 1. Análisis de Datos y Clasificacion de noticias verdaderas y Falsas
 
+
+## [Etapa 1](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/wiki/Etapa-1)
+## [Etapa 2](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/wiki/Etapa-2)
+
 ## Descripcion
 
 El auge de las noticias falsas ha generado un impacto significativo en la sociedad, afectando la opinión pública, la estabilidad política y la confianza en las instituciones democráticas. Estas noticias, muchas veces diseñadas para manipular, polarizar o desinformar, pueden influir en elecciones, generar pánico social y ser utilizadas como herramientas de desestabilización. La rápida propagación de la desinformación en plataformas digitales y redes sociales ha hecho evidente la necesidad de herramientas automatizadas que permitan su detección y mitigación.
@@ -14,8 +18,4 @@ El modelo implementado es de **aprendizaje supervisado** y se basa en técnicas 
 - Adriana Sofía Rozo Cepeda - 202211498
 - Tomas Alberto Rodríguez Peña - 202212868
 
-## [Link Video Resultados](https://www.youtube.com/watch?v=9AljS4o6NeM)
-
-## [Etapa 1](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/wiki/Etapa-1)
-## [Etapa 2](https://github.com/Inteligencia-de-Negocios-202501/proyecto-analitica-de-datos/wiki/Etapa-2)
 
