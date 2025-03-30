@@ -83,7 +83,7 @@ La solución respalda el proceso de **verificación y moderación de contenido**
 # Sección 5: Resultados
 
 ## Video de Resultados
-El video demostrativo se encuentra disponible en: [Ejemplo de Enlace](https://example.com/video/resultado_api)
+El video demostrativo se encuentra disponible en: [Youtube](https://youtu.be/JJ9K19zuWLA)
 
 ## Impacto en Colombia
 La detección temprana de noticias falsas contribuye a preservar la estabilidad social y política, al tiempo que fortalece la transparencia institucional y la confianza ciudadana.
